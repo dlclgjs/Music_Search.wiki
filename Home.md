@@ -11,8 +11,10 @@ Welcome to the music search wiki!
 ## Genius API 사용법
 ### Genius 사이트 접속
 1. 아래의 웹사이트에 접속하여 회원 가입을 한다.
+
 https://genius.com/
 2. 회원 가입이 완료되었다면 홈페이지에서 밑으로 스크롤하여 아래 링크로 접속한다
+
 https://genius.com/developers
 ### API key 발급
 1. https://genius.com/developers에 접속했다면 가장 먼저 보이는 CREATE AN API CLIENT를 눌러 접속한다.
