@@ -4,10 +4,7 @@ Welcome to the music search wiki!
 
 #Music Search
 
-## 
-### 커밋 시기
-커밋은 언제하는지 적업봅시다.
-### 커밋 메세지 컨벤션
+
 # Genius API
 ## Genius API 사용법
 ### Genius 사이트 접속
@@ -50,6 +47,7 @@ GENIUS_API_KEY=your_actual_api_key
 ### 코드에서 dotenv 사용
 1. dotenv 라이브러리를 사용하여 .env 파일에서 환경 변수를 로드합니다. 기존 코드에서 직접 API 키를 사용하지 않고 환경 변수를 통해 가져오도록 수정합니다.
 
+
 import os
 from dotenv import load_dotenv
 
@@ -59,5 +57,4 @@ GENIUS_API_KEY = os.getenv("GENIUS_API_KEY")
 if not GENIUS_API_KEY:
     raise ValueError("Genius API 키가 설정되지 않았습니다. 환경 변수 'GENIUS_API_KEY'를 설정하세요.")
 
-#문서링크
-[Test](?)
+
