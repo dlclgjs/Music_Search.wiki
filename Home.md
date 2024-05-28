@@ -20,6 +20,7 @@ https://genius.com/developers
 ### API key 발급
 1. genius의 developers에 접속했다면 가장 먼저 보이는 CREATE AN API CLIENT를 눌러 접속한다.
 https://genius.com/api-clients/new
+
 2. 해당 사이트에 접속됐다면 아래의 정보를 입력하고 키를 발급받는다.
 
 APP NAME: 
