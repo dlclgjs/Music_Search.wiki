@@ -21,9 +21,13 @@ https://genius.com/developers
 1. https://genius.com/developers에 접속했다면 가장 먼저 보이는 CREATE AN API CLIENT를 눌러 접속한다.
 https://genius.com/api-clients/new
 2. 해당 사이트에 접속됐다면 아래의 정보를 입력하고 키를 발급받는다.
+
 APP NAME: 
+
 ICON URL(선택): 
+
 APP WEBSITE URL: 
+
 REDIRECT URL(선택):
 3. 키가 발급 됐다면 API Clients로 이동하여 CLIENT SECRET을 확인하고 복사하여 사용한다.
 https://genius.com/api-clients
