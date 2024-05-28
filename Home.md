@@ -29,6 +29,7 @@ ICON URL(선택):
 APP WEBSITE URL: 
 
 REDIRECT URL(선택):
+
 3. 키가 발급 됐다면 API Clients로 이동하여 CLIENT SECRET을 확인하고 복사하여 사용한다.
 https://genius.com/api-clients
  
