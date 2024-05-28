@@ -21,6 +21,7 @@ GENIUS_API_KEY=your_actual_api_key
 1. 숨겨둔 API 키를 함께 git 하지 않기 위해 gitignore에 추가합니다.
 ### 코드에서 dotenv 사용
 1. dotenv 라이브러리를 사용하여 .env 파일에서 환경 변수를 로드합니다. 기존 코드에서 직접 API 키를 사용하지 않고 환경 변수를 통해 가져오도록 수정합니다.
+
 import os
 from dotenv import load_dotenv
 
